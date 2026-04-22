@@ -78,7 +78,7 @@ export const metadata: Metadata = {
       "Trabzon'da 7/24 havalimanı transferi, şehir içi ulaşım ve özel turlar.",
     images: [
       {
-        url: "/opengraph-image",
+        url: "/og",
         width: 1200,
         height: 630,
         alt: "Trabzon Taksi — Şehri bilen bir şoförle, her an yanında.",
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
     title: "Trabzon Taksi — Şehri bilen bir şoförle, her an yanında.",
     description:
       "Trabzon'da 7/24 havalimanı transferi, şehir içi ulaşım ve özel turlar.",
-    images: ["/opengraph-image"],
+    images: ["/og"],
   },
   // Search Console / Bing / Yandex doğrulama tokenları buraya eklenir.
   // verification: { google: "...", yandex: "...", other: { "msvalidate.01": "..." } },

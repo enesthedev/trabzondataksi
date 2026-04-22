@@ -11,10 +11,10 @@ import uzungolManzara from "./images/uzungol-manzara.jpg";
 import logoCream from "./images/trabzondataksi-cream.svg";
 
 const SITE_URL = "https://trabzondataksi.com";
-const PHONE_DISPLAY = "+90 539 313 29 93";
-const PHONE_TEL = "+905393132993";
-const PHONE_SCHEMA = "+90-539-313-29-93";
-const WHATSAPP_URL = "https://wa.me/905393132993";
+const PHONE_DISPLAY = "+90 552 751 70 61";
+const PHONE_TEL = "+905527517061";
+const PHONE_SCHEMA = "+90-552-751-70-61";
+const WHATSAPP_URL = "https://wa.me/905527517061";
 
 // TODO: Replace placeholder address/geo with the real business location before launch.
 const taxiServiceSchema = {
@@ -22,7 +22,7 @@ const taxiServiceSchema = {
   "@type": "TaxiService",
   name: "Trabzon Taksi",
   url: SITE_URL,
-  image: `${SITE_URL}/opengraph-image`,
+  image: `${SITE_URL}/og`,
   description:
     "Trabzon'da 7/24 havalimanı transferi, şehir içi ulaşım ve özel turlar — tek bir taksiyle, Trabzon'u bilen bir şoförle.",
   serviceType: ["Havalimanı transferi", "Şehir içi ulaşım", "Özel tur"],
@@ -44,7 +44,7 @@ const taxiServiceSchema = {
     "@id": `${SITE_URL}#business`,
     name: "Trabzon Taksi",
     url: SITE_URL,
-    image: `${SITE_URL}/opengraph-image`,
+    image: `${SITE_URL}/og`,
     priceRange: "₺₺",
     telephone: PHONE_SCHEMA,
     address: {
@@ -380,7 +380,7 @@ export default function Home() {
 
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
                   <a
-                    href="tel:+905393132993"
+                    href="tel:+905527517061"
                     className="group relative inline-flex items-center gap-3 rounded-full bg-[var(--brand-ink)] py-2 pl-2 pr-6 text-[var(--brand-cream)] transition-transform hover:-translate-y-0.5"
                   >
                     <span
@@ -394,7 +394,7 @@ export default function Home() {
                         Hemen ara · ücretsiz
                       </span>
                       <span className="font-mono text-lg font-semibold tabular-nums">
-                        +90 539 313 29 93
+                        +90 552 751 70 61
                       </span>
                     </span>
                     <ArrowUpRight
@@ -811,7 +811,7 @@ export default function Home() {
 
               <div className="flex flex-col gap-4">
                 <a
-                  href="tel:+905393132993"
+                  href="tel:+905527517061"
                   className="group relative flex items-center justify-between gap-4 rounded-2xl bg-[var(--brand-ink)] p-3 pr-6 text-[var(--brand-cream)] shadow-[0_24px_50px_-24px_color-mix(in_oklab,var(--brand-ink)_60%,transparent)] transition-transform hover:-translate-y-1"
                 >
                   <span className="flex items-center gap-4">
@@ -823,7 +823,7 @@ export default function Home() {
                         Hemen ara · ücretsiz
                       </span>
                       <span className="font-mono text-xl font-semibold tabular-nums">
-                        +90 539 313 29 93
+                        +90 552 751 70 61
                       </span>
                     </span>
                   </span>
@@ -831,7 +831,7 @@ export default function Home() {
                 </a>
 
                 <a
-                  href="https://wa.me/905393132993"
+                  href="https://wa.me/905527517061"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group relative flex items-center justify-between gap-4 rounded-2xl border-2 border-[var(--brand-ink)] p-3 pr-6 text-[var(--brand-ink)] transition-colors hover:bg-[var(--brand-ink)] hover:text-[var(--brand-cream)]"

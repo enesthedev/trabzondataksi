@@ -71,7 +71,7 @@ export function SiteNav() {
 
         <div className="flex items-center gap-3">
           <a
-            href="tel:+905393132993"
+            href="tel:+905527517061"
             aria-label="7/24 hemen ara"
             className="hidden items-center gap-2.5 text-[var(--brand-ink)] xl:inline-flex"
           >
@@ -83,7 +83,7 @@ export function SiteNav() {
                 7/24 hemen ara
               </span>
               <span className="font-mono text-[13px] font-semibold tabular-nums">
-                +90 539 313 29 93
+                +90 552 751 70 61
               </span>
             </span>
           </a>
@@ -148,17 +148,17 @@ export function SiteNav() {
 
                 <div className="mt-auto flex flex-col gap-4 pt-10">
                   <a
-                    href="tel:+905393132993"
+                    href="tel:+905527517061"
                     aria-label="7/24 hemen ara"
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--brand-ink)] px-6 py-4 text-[var(--brand-cream)]"
                   >
                     <Phone className="size-4" strokeWidth={2.4} />
                     <span className="font-mono text-sm tabular-nums">
-                      +90 539 313 29 93
+                      +90 552 751 70 61
                     </span>
                   </a>
                   <a
-                    href="https://wa.me/905393132993"
+                    href="https://wa.me/905527517061"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="WhatsApp'tan yaz"

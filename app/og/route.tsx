@@ -1,11 +1,17 @@
+import fs from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
-export const alt = "Trabzon Taksi — Şehri bilen bir şoförle, her an yanında.";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const dynamic = "force-static";
+export const revalidate = false;
 
-export default function OpengraphImage() {
+const size = { width: 1200, height: 630 };
+
+const logoDataUrl = `data:image/png;base64,${fs
+  .readFileSync(path.join(process.cwd(), "app", "apple-icon.png"))
+  .toString("base64")}`;
+
+export function GET() {
   return new ImageResponse(
     (
       <div
@@ -22,34 +28,14 @@ export default function OpengraphImage() {
           color: "#0f0f0f",
         }}
       >
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 20,
-            fontSize: 28,
-            fontWeight: 600,
-            letterSpacing: "0.04em",
-            textTransform: "uppercase",
-          }}
-        >
-          <div
-            style={{
-              width: 56,
-              height: 56,
-              borderRadius: 14,
-              background: "#0f0f0f",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              color: "#F5D021",
-              fontSize: 32,
-              fontWeight: 800,
-            }}
-          >
-            T
-          </div>
-          Trabzon Taksi
+        <div style={{ display: "flex", alignItems: "center" }}>
+          <img
+            src={logoDataUrl}
+            width={72}
+            height={72}
+            alt=""
+            style={{ borderRadius: 16 }}
+          />
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
@@ -98,6 +84,6 @@ export default function OpengraphImage() {
         </div>
       </div>
     ),
-    { ...size }
+    { ...size },
   );
 }
